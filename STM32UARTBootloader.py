@@ -4,7 +4,7 @@ import time
 from simple_term_menu import TerminalMenu
 
 def main():
-    options = ["Configuration","GET_INFO","Dump_Flash","Write_Flash",'earase',"exit"]
+    options = ["Configuration","GET_INFO","Dump_Flash","Write_Flash",'erase',"exit"]
     t = TerminalMenu(options,title="STM32 - Make Sure You are in SystemMemory Mode")
     index = t.show()
     selected= options[index]
@@ -233,6 +233,6 @@ while(True):
     dump()
  elif selected=="Write_Flash":
     write_flash()
- elif selected == "earase":
+ elif selected == "erase":
      extended()
  main()
